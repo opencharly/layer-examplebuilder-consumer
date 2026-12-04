@@ -47,7 +47,7 @@ test -f /opt/examplebuilder-artifact
 
 - `charly.yml` — the `examplebuilder-consumer:` candy entity: the
   `external_builder:` selection and the runtime `check:` step.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
